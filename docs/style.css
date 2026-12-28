@@ -144,7 +144,8 @@ button[hidden], .menu-main #continue[hidden] { display: none; }
 #install ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; text-align: left; counter-reset: step; }
 #install li { counter-increment: step; display: grid; grid-template-columns: 30px 1fr; gap: 10px; align-items: center; line-height: 1.1; }
 #install li::before { content: counter(step); display: grid; place-content: center; width: 30px; height: 30px; background: #14283a; color: #fbf5e3; }
-#install svg { width: 20px; height: 24px; vertical-align: -4px; fill: none; stroke: #2f7fc4; stroke-width: 2; }
-#install small { max-width: 24em; font-size: 19px; color: #3f5566; }
+#install ol[hidden] { display: none; }
+#install ol { max-width: 27em; }
+#install b { font-weight: 400; color: #1f66a6; }
 #install button { margin: 0; }
 @media (max-height: 420px) { #install img { display: none; } #install { gap: 8px; } }

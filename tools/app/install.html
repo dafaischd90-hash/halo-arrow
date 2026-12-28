@@ -1,11 +1,16 @@
 <section id="install" role="dialog" aria-labelledby="install-title" hidden>
   <img src="icon-180.png" alt="">
   <h2 id="install-title">Halo &amp; Arrow als App</h2>
-  <ol>
-    <li><span>Auf Teilen tippen <svg viewBox="0 0 20 24" aria-hidden="true"><path d="M6 9H3v13h14V9h-3M10 15V2M6 6l4-4 4 4"/></svg></span></li>
-    <li><span>„Zum Home-Bildschirm“ wählen</span></li>
+  <ol id="install-safari">
+    <li><span>In der Leiste von Safari, also außerhalb dieser Seite, auf <b>Teilen</b> tippen. Nicht zu sehen? Erst auf <b>•••</b> tippen.</span></li>
+    <li><span>Nach unten wischen und „Zum Home-Bildschirm“ wählen</span></li>
     <li><span>Auf „Hinzufügen“ tippen und das Spiel über das neue Symbol starten</span></li>
   </ol>
-  <small>Kein Teilen-Knopf zu sehen? Öffne den Link in Safari.</small>
+  <ol id="install-other" hidden>
+    <li><span>Unten auf „Link kopieren“ tippen</span></li>
+    <li><span>Safari öffnen, den Link oben in die Adresszeile einfügen und öffnen</span></li>
+    <li><span>Dort der Anleitung folgen</span></li>
+  </ol>
+  <button id="install-copy" type="button" hidden>Link kopieren</button>
   <button id="install-skip" class="quiet" type="button">Hier im Browser spielen</button>
 </section>
