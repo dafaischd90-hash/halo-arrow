@@ -1,0 +1,5 @@
+halo-arrow-app.zip
+__pycache__/
+.*
+!.gitignore
+!.nojekyll
